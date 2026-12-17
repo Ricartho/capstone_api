@@ -1,7 +1,10 @@
-# capstone API
+# Student Engagement Web Portal | API  (Capstone Project)
 
-Student Engagement Web Portal (API)
+This project was completed as part of a capstone project for my software engineering group at Kennesaw State University in the fall of 2025. The goal of this project is to provide students with a centralized space dedicated to engagement and recognition, and to offer the College of Computing and Software Engineering (CCSE) greater visibility into student participation over time. <br>
 
+Please note that we have retained all branches to highlight the active participation of the group members, and that the source code in this repository corresponds to version 1 of the project. For production deployment, further improvements and security measures are required.<br>
+
+Sponsor: Kennesaw State University - College of Computing and Software Engineering (CCSE)
 
 # Overview
 
